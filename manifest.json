@@ -1,0 +1,10 @@
+{
+  "id": "wechat-importer",
+  "name": "Wechat Importer",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Import WeChat Official Account articles (公众号文章) into Obsidian as Markdown notes. Paste a link, click import, done.",
+  "author": "WorkBuddy",
+  "authorUrl": "https://github.com/Ashley-321",
+  "isDesktopOnly": false
+}
